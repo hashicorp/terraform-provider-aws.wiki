@@ -1,5 +1,3 @@
-# Contributing to Terraform - AWS Provider
-
 **First:** if you're unsure or afraid of _anything_, ask for help! You can
 submit a work in progress (WIP) pull request, or file an issue with the parts
 you know. We'll do our best to guide you in the right direction, and let you
