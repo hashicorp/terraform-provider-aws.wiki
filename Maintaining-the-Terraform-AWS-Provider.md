@@ -4,6 +4,10 @@ Our duties include reviewing pull requests, triaging new bug reports, and releas
 
 We're excited to be able to work with community contributors throughout this process. The [contributing guide](https://github.com/terraform-providers/terraform-provider-aws/blob/master/.github/CONTRIBUTING.md) will tell you more about how to be a part of that.
 
+* Pull requests
+* Issue triage
+* Release process
+
 - [Pull Requests](#pull-requests)
     - [Pull Request Review Process](#pull-request-review-process)
         - [Dependency Updates](#dependency-updates)
