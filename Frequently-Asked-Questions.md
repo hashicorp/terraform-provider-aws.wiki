@@ -1,5 +1,11 @@
 ## How do I learn more about using Terraform and the AWS Provider?
 
+If you're new to all of this, start with the official [tutorial](https://learn.hashicorp.com/terraform/getting-started/install). This will walk you through the basics of using Terraform with AWS.
+
+For more specific questions, use the Terraform Providers section of the [Community Portal](https://discuss.hashicorp.com/c/terraform-providers).
+
+You can meet other people who use Terraform at [HashiCorp events](https://www.hashicorp.com/events), including the monthly HUGs and HashiConf.
+
 ## When will this pull request be merged?
 
 Due to the high volume of PRs and Issues on the AWS provider, we are not able to review and merge each PR as they come in.
