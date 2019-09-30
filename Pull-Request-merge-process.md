@@ -10,14 +10,11 @@
 
 - Add this pull request to the upcoming release milestone
 - Add any linked issues that will be closed by the pull request to the same upcoming release milestone
-- Merge the pull request
+- Edit the PR title as needed to clearly identify the nature of the change
+- Merge the pull request using 'squash and merge' as the default
 - Delete the branch (if the branch is on this repository)
 - Determine if the pull request should have a CHANGELOG entry by reviewing the [Pull Request Types to CHANGELOG section](#pull-request-types-to-changelog). If so, update the repository `CHANGELOG.md` by directly committing to the `master` branch (e.g. editing the file in the GitHub web interface). See also the [Extending Terraform documentation](https://www.terraform.io/docs/extend/best-practices/versioning.html) for more information about the expected CHANGELOG format.
-- Leave a comment on any issues closed by the pull request noting that it has been merged and when to expect the release containing it, e.g.
-
-```markdown
-The fix for this has been merged and will release with version X.Y.Z of the Terraform AWS Provider, expected in the XXX timeframe.
-```
+- GitHub HashiBot will leave a comment and close any related issues on the same milestone, when the release has been completed.
 
 # Pull Request Types to CHANGELOG
 
