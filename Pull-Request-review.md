@@ -2,8 +2,8 @@
   - [Dependency Updates](#dependency-updates)
     - [AWS Go SDK Updates](#aws-go-sdk-updates)
     - [Terraform Updates](#terraform-updates)
-- [Pull Request Merge Process](#pull-request-merge-process)
-- [Pull Request Types to CHANGELOG](#pull-request-types-to-changelog)
+- [Pull Request Merge Process](https://github.com/terraform-providers/terraform-provider-aws/wiki/Pull-Request-merge-process#pull-request-merge-process)
+- [Pull Request Types to CHANGELOG](https://github.com/terraform-providers/terraform-provider-aws/wiki/Pull-Request-merge-process#pull-request-types-to-changelog)
 
 # Pull Request Review Process
 
