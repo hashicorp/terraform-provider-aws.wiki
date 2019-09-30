@@ -6,4 +6,4 @@ We're excited to be able to work with community contributors throughout this pro
 
 * Pull requests: [review](https://github.com/terraform-providers/terraform-provider-aws/wiki/Pull-Request-review) and [merge](https://github.com/terraform-providers/terraform-provider-aws/wiki/Pull-Request-merge-process)
 * [Issue triage](https://github.com/terraform-providers/terraform-provider-aws/wiki/Issue-triage)
-* Release process
+* [Release process](https://github.com/terraform-providers/terraform-provider-aws/wiki/Release-process)
