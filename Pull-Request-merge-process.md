@@ -1,8 +1,8 @@
-- [Pull Requests](#pull-requests)
-    - [Pull Request Review Process](#pull-request-review-process)
-        - [Dependency Updates](#dependency-updates)
-            - [AWS Go SDK Updates](#aws-go-sdk-updates)
-            - [Terraform Updates](#terraform-updates)
+- [Pull Requests](https://github.com/terraform-providers/terraform-provider-aws/wiki/Pull-Request-review)
+    - [Pull Request Review Process](https://github.com/terraform-providers/terraform-provider-aws/wiki/Pull-Request-review#pull-request-review-process)
+        - [Dependency Updates](https://github.com/terraform-providers/terraform-provider-aws/wiki/Pull-Request-review#dependency-updates)
+            - [AWS Go SDK Updates](https://github.com/terraform-providers/terraform-provider-aws/wiki/Pull-Request-review#aws-go-sdk-updates)
+            - [Terraform Updates](https://github.com/terraform-providers/terraform-provider-aws/wiki/Pull-Request-review#terraform-updates)
     - [Pull Request Merge Process](#pull-request-merge-process)
     - [Pull Request Types to CHANGELOG](#pull-request-types-to-changelog)
 
