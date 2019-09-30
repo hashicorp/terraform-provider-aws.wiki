@@ -1,6 +1,6 @@
 ## How do I learn more about using Terraform and the AWS Provider?
 
-If you're new to all of this, start with the official [tutorial](https://learn.hashicorp.com/terraform/getting-started/install). This will walk you through the basics of using Terraform with AWS. Our [documentation](https://www.terraform.io/docs/providers/aws/index.html provides a number of usage examples for the available AWS services.
+If you're new to all of this, start with the official [tutorial](https://learn.hashicorp.com/terraform/getting-started/install). This will walk you through the basics of using Terraform with AWS. Our [documentation](https://www.terraform.io/docs/providers/aws/index.html) provides a number of usage examples for the available AWS services.
 
 For more specific questions, use the Terraform Providers section of the [Community Portal](https://discuss.hashicorp.com/c/terraform-providers).
 
