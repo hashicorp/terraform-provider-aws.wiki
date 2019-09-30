@@ -1,14 +1,11 @@
-- [Pull Requests](#pull-requests)
-    - [Pull Request Review Process](#pull-request-review-process)
-        - [Dependency Updates](#dependency-updates)
-            - [AWS Go SDK Updates](#aws-go-sdk-updates)
-            - [Terraform Updates](#terraform-updates)
-    - [Pull Request Merge Process](#pull-request-merge-process)
-    - [Pull Request Types to CHANGELOG](#pull-request-types-to-changelog)
+- [Pull Request Review Process](#pull-request-review-process)
+  - [Dependency Updates](#dependency-updates)
+    - [AWS Go SDK Updates](#aws-go-sdk-updates)
+    - [Terraform Updates](#terraform-updates)
+- [Pull Request Merge Process](#pull-request-merge-process)
+- [Pull Request Types to CHANGELOG](#pull-request-types-to-changelog)
 
-## Pull Requests
-
-### Pull Request Review Process
+# Pull Request Review Process
 
 Notes for each type of pull request are (or will be) available in subsections below.
 
@@ -45,9 +42,9 @@ Output from acceptance testing in AWS GovCloud (US):
 ```
 ``````
 
-#### Dependency Updates
+## Dependency Updates
 
-##### AWS Go SDK Updates
+### AWS Go SDK Updates
 
 Almost exclusively, `github.com/aws/aws-sdk-go` updates are additive in nature. It is generally safe to only scan through them before approving and merging. If you have any concerns about any of the service client updates such as suspicious code removals in the update, or deprecations introduced, run the acceptance testing for potentially affected resources before merging.
 
@@ -234,6 +231,6 @@ ENHANCEMENTS:
 * backend/s3: Support automatic region validation for `XX-XXXXX-#` [GH-####]
 ```
 
-##### Terraform Updates
+### Terraform Updates
 
 Run the full acceptance testing suite against the pull request and verify there are no new or unexpected failures.
