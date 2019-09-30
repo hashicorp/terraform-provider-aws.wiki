@@ -1,0 +1,1 @@
+If you suspect you've found a security issue in Terraform or the AWS Provider, please [follow the HashiCorp security reporting process](https://www.hashicorp.com/security).
