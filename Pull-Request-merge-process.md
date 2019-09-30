@@ -5,7 +5,6 @@
             - [Terraform Updates](#terraform-updates)
     - [Pull Request Merge Process](#pull-request-merge-process)
     - [Pull Request Types to CHANGELOG](#pull-request-types-to-changelog)
-- [Release Process](#release-process)
 
 ### Pull Request Merge Process
 
