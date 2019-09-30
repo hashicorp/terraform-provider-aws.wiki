@@ -8,7 +8,7 @@ You can meet other people who use Terraform at [HashiCorp events](https://www.ha
 
 ## When will this pull request be merged?
 
-Due to the high volume of PRs and Issues on the AWS provider, we are not able to review and merge each PR as they come in.
+Due to the high volume of PRs and Issues on the AWS provider, we're not able to review and merge each PR as they come in.
 
 Once a PR no longer has the WIP tag and passes all of the status checks, it is ready for review by the AWS provider team. In order to ensure that PRs are reviewed as quickly as possible, we recommend reviewing the [Checklist for Contribution](https://github.com/terraform-providers/terraform-provider-aws/blob/master/.github/CONTRIBUTING.md#checklists-for-contribution). In particular, we’ll be looking for a complete set of acceptance tests with your own test-run results and a link to a related issue that includes all of the requested elements.
 
